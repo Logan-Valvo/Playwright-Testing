@@ -1,0 +1,16 @@
+# Virtual env
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Playwright
+playwright/.cache/
+test-results/
+
+# OS
+.DS_Store
+
+# Env files
+.env
